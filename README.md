@@ -32,4 +32,4 @@ You can download the latest version of Realtek-Audio-Driver-Cleaner directly fro
 3. Click **Clean** to remove old and corrupted Realtek audio drivers.
 4. (Optional) Use the **Update** function to install the newest compatible driver version.
 5. Reboot your PC to apply all changes and ensure optimal audio performance.
-                 
+                  
